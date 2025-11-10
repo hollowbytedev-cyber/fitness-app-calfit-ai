@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1026134337064",
+    "project_id": "calfit-d4334",
+    "storage_bucket": "calfit-d4334.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026134337064:android:2e3530ccc83b37f0b7371d",
+        "android_client_info": {
+          "package_name": "com.calfitai.calfitai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwr-kNSUoyvip9ulMeRdpLc_6xiEaj9c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026134337064:android:eaaca31240392f9bb7371d",
+        "android_client_info": {
+          "package_name": "com.physiiq.physiiq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwr-kNSUoyvip9ulMeRdpLc_6xiEaj9c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026134337064:android:53038be92b97c316b7371d",
+        "android_client_info": {
+          "package_name": "com.signaledge.calfit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwr-kNSUoyvip9ulMeRdpLc_6xiEaj9c0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

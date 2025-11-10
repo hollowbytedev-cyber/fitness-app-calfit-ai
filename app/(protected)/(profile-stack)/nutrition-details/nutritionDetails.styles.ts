@@ -1,0 +1,20 @@
+import { Theme } from "@/theme";
+import { StyleSheet } from "react-native";
+import { EdgeInsets } from "react-native-safe-area-context";
+
+export const styleProvider = (theme: Theme, insets: EdgeInsets) => {
+  return StyleSheet.create({
+    scrollContainer: { flex: 1 },
+    title: { marginVertical: 8 },
+    container: { marginBottom: 12 },
+    bottomContainer: {
+      marginTop: "auto",
+      paddingVertical: 10,
+      backgroundColor: theme.pallet.background,
+    },
+    leftTitle: {
+      fontFamily: theme.font.primary,
+    },
+    rightLabelStyle: { fontFamily: theme.font.primarySemiBold },
+  });
+};

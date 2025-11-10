@@ -1,0 +1,6 @@
+{
+    "sdkEnabled": true,
+    "autoStartTrackingEnabled": true,
+    "trackAirbridgeDeeplinkOnlyEnabled": true,
+    "isHandleAirbridgeDeeplinkOnly": true
+}
